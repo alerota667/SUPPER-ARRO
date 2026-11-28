@@ -1,0 +1,8 @@
+{
+  "name": "Super Pixa Adventure",
+  "description": "A classic multi-level retro side-scrolling 2D platformer with 4 handcrafted worlds, power-ups, interactive blocks, patrolling enemies, and synthesized 8-bit audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
